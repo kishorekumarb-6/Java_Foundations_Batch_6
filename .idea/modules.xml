@@ -1,8 +1,9 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ProjectModuleManager">
-    <modules>
-      <module fileurl="file://$PROJECT_DIR$/Invoice Text Formatter.iml" filepath="$PROJECT_DIR$/Invoice Text Formatter.iml" />
-    </modules>
-  </component>
+    <component name="ProjectModuleManager">
+        <modules>
+            <module fileurl="file://$PROJECT_DIR$/Customer Master Deduplication.iml" filepath="$PROJECT_DIR$/Customer Master Deduplication.iml" />
+        </modules>
+    </component>
 </project>
